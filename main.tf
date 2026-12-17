@@ -96,6 +96,6 @@ resource "aws_instance" "main" {
   key_name                    = var.key_name
 
   tags = {
-    Name = "my-terraform-ec2"
+    Name = "my-terraform-ec2-new"
   }
 }
